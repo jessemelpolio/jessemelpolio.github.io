@@ -9,13 +9,21 @@ layout: academic
   </div>
   <p class="role">{{ cv.basics.label }} · Gemini</p>
   <p>{{ cv.basics.summary }}</p>
-  <p><a href="mailto:{{ site.email | encode_email }}">Email</a> · <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}">Google Scholar</a></p>
+  <p>
+    <a href="mailto:{{ site.email | encode_email }}">Email</a> ·
+    <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}">Google Scholar</a>
+  </p>
 
   <h2>Experience</h2>
   {% for job in cv.work %}
     <div class="dated">
-      <span>{{ job.startDate | date: '%b %Y' }} – {% if job.endDate %}{{ job.endDate | date: '%b %Y' }}{% else %}present{% endif %}</span>
-      <div><a href="{{ job.url }}">{{ job.name }}</a><p>{{ job.position }}</p></div>
+      <span>
+        {{- job.startDate | date: '%b %Y' }} – {% if job.endDate %}{{ job.endDate | date: '%b %Y' }}{% else %}present{% endif -%}
+      </span>
+      <div>
+        <a href="{{ job.url }}">{{ job.name }}</a>
+        <p>{{ job.position }}</p>
+      </div>
     </div>
   {% endfor %}
 
@@ -23,7 +31,10 @@ layout: academic
   {% for school in cv.education %}
     <div class="dated">
       <span>{{ school.startDate | slice: 0, 4 }} – {{ school.endDate | slice: 0, 4 }}</span>
-      <div><a href="{{ school.url }}">{{ school.institution | split: ',' | first }}</a><p>{{ school.summary }}</p></div>
+      <div>
+        <a href="{{ school.url }}">{{ school.institution | split: ',' | first }}</a>
+        <p>{{ school.summary }}</p>
+      </div>
     </div>
   {% endfor %}
 
@@ -32,14 +43,22 @@ layout: academic
     <a class="more" href="{{ '/publications/' | relative_url }}">All publications →</a>
   </div>
   {% for paper in cv.publications limit: 6 %}
-    <div class="dated"><span>{{ paper.publisher }}</span><div><a href="{{ paper.url }}">{{ paper.name }}</a></div></div>
+    <div class="dated">
+      <span>{{ paper.publisher }}</span>
+      <div>
+        <a href="{{ paper.url }}">{{ paper.name }}</a>
+      </div>
+    </div>
   {% endfor %}
 
   <h2>Selected honors</h2>
   {% for award in cv.awards limit: 4 %}
     <div class="dated">
       <span>{{ award.date | slice: 0, 4 }}</span>
-      <div>{{ award.title }}{% if award.awarder != '' %}, {{ award.awarder }}{% endif %}</div>
+      <div>
+        {{ award.title -}}
+        {%- if award.awarder != '' %}, {{ award.awarder }}{% endif %}
+      </div>
     </div>
   {% endfor %}
 
@@ -47,7 +66,9 @@ layout: academic
   {% assign groups = 'current,former_mentee' | split: ',' %}
   {% for group in groups %}
     <div class="dated">
-      <span>{% if group == 'current' %}Collaborators{% else %}Former mentees{% endif %}</span>
+      <span>
+        {%- if group == 'current' %}Collaborators{% else %}Former mentees{% endif -%}
+      </span>
       <div>
         {%- assign first = true -%}
         {%- for family in site.data.coauthors -%}
@@ -67,12 +88,19 @@ layout: academic
   {% assign service = site.data.service %}
   <div class="dated">
     <span>Co-organizer</span>
-    <div>{% for event in service.organizing %}<a href="{{ event.url }}">{{ event.name }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</div>
+    <div>
+      {% for event in service.organizing -%}
+        <a href="{{ event.url }}">{{ event.name }}</a>
+        {%- unless forloop.last %}, {% endunless -%}
+      {%- endfor %}
+    </div>
   </div>
   <div class="dated">
-    <span>Conference reviewer</span><div>{{ service.reviewing.conferences | join: ', ' }}</div>
+    <span>Conference reviewer</span>
+    <div>{{ service.reviewing.conferences | join: ', ' }}</div>
   </div>
   <div class="dated">
-    <span>Journal reviewer</span><div>{{ service.reviewing.journals | join: ', ' }}</div>
+    <span>Journal reviewer</span>
+    <div>{{ service.reviewing.journals | join: ', ' }}</div>
   </div>
 </article>

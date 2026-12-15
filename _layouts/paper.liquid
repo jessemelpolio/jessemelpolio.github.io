@@ -2,26 +2,41 @@
 ---
 {% assign figure = site.data.figures[entry.key] %}
 {% assign paper_url = entry.html | default: entry.pdf %}
-{% if entry.arxiv and paper_url == nil %}
+{% if entry.arxiv and paper_url == null %}
   {% assign paper_url = entry.arxiv | prepend: 'https://arxiv.org/abs/' %}
 {% endif %}
 {% assign title_url = paper_url | default: entry.website | default: entry.code %}
 <article class="paper" data-area="{{ entry.category | escape }}">
   {% if page.url == '/' and figure %}
-    <a class="thumbnail" href="{{ '/assets/figures/' | append: figure.image | relative_url }}" aria-label="Enlarge figure for {{ entry.title | escape }}">
+    <a
+      class="thumbnail"
+      href="{{ '/assets/figures/' | append: figure.image | relative_url }}"
+      aria-label="Enlarge figure for {{ entry.title | escape }}"
+    >
       <img src="{{ '/assets/figures/' | append: figure.image | relative_url }}" alt="{{ figure.alt | escape }}" loading="lazy">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m0-6-6 6M10 20H4v-6m0 6 6-6"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M14 4h6v6m0-6-6 6M10 20H4v-6m0 6 6-6"/>
+      </svg>
     </a>
   {% endif %}
   <div class="citation">
-    <div class="venue">{{ entry.abbr }} {{ entry.year }}{% if entry.abbr == 'arXiv' %} · Preprint{% endif %}{% if entry.award %} <span>{{ entry.award }}</span>{% endif %}</div>
+    <div class="venue">
+      {{ entry.abbr }}
+      {{ entry.year -}}
+      {%- if entry.abbr == 'arXiv' %} · Preprint{% endif -%}
+      {%- if entry.award %}
+        <span>{{ entry.award }}</span>
+      {%- endif %}
+    </div>
     {% if page.url == '/' %}<h3>{% else %}<h2>{% endif %}
-      {% if title_url %}<a href="{{ title_url }}">{% endif %}{{ entry.title }}{% if title_url %}</a>{% endif %}
+    {% if title_url %}<a href="{{ title_url }}">{% endif -%}
+    {{- entry.title -}}
+    {%- if title_url %}</a>{% endif %}
     {% if page.url == '/' %}</h3>{% else %}</h2>{% endif %}
     <p class="authors">
       {%- for author in entry.author_array -%}
         {%- assign surname = author.last | downcase | remove_accents -%}
-        {%- assign author_url = nil -%}
+        {%- assign author_url = null -%}
         {%- for person in site.data.coauthors[surname] -%}
           {%- if person.firstname contains author.first -%}{%- assign author_url = person.url -%}{%- endif -%}
         {%- endfor -%}
@@ -31,22 +46,46 @@
           <strong>{{ full_name }}</strong>
         {%- elsif author_url -%}
           <a href="{{ author_url }}">{{ full_name }}</a>
-        {%- else -%}{{ full_name }}{%- endif -%}
-        {%- if entry.additional_info contains 'Joint first' and forloop.index <= 2 -%}<sup>*</sup>{%- endif -%}
+        {%- else -%}
+          {{ full_name }}
+        {%- endif -%}
+        {%- if entry.additional_info contains 'Joint first' and forloop.index <= 2 -%}
+          <sup>*</sup>
+        {%- endif -%}
       {%- endfor -%}
-      {% if entry.additional_info %}<small>{{ entry.additional_info }}</small>{% endif %}
+      {% if entry.additional_info -%}
+        <small>{{ entry.additional_info }}</small>
+      {%- endif %}
     </p>
     <div class="resources">
-      {% if paper_url %}<a href="{{ paper_url }}">Paper</a>{% endif %}
-      {% if entry.code %}<a href="{{ entry.code }}">Code</a>{% endif %}
-      {% if entry.website %}<a href="{{ entry.website }}">Project</a>{% endif %}
-      {% if entry.video %}<a href="{{ entry.video }}">Video</a>{% endif %}
+      {% if paper_url -%}
+        <a href="{{ paper_url }}">Paper</a>
+      {%- endif %}
+      {% if entry.code -%}
+        <a href="{{ entry.code }}">Code</a>
+      {%- endif %}
+      {% if entry.website -%}
+        <a href="{{ entry.website }}">Project</a>
+      {%- endif %}
+      {% if entry.video -%}
+        <a href="{{ entry.video }}">Video</a>
+      {%- endif %}
       {% unless page.url == '/' %}
         {% if entry.arxiv %}
-          {% unless paper_url contains 'arxiv.org' %}<a href="https://arxiv.org/abs/{{ entry.arxiv }}">arXiv</a>{% endunless %}
+          {% unless paper_url contains 'arxiv.org' -%}
+            <a href="https://arxiv.org/abs/{{ entry.arxiv }}">arXiv</a>
+          {%- endunless %}
         {% endif %}
-        {% if entry.abstract %}<details><summary>Abstract</summary><p>{{ entry.abstract }}</p></details>{% endif %}
-        <details><summary>BibTeX</summary><pre>{{ entry.bibtex | hideCustomBibtex | escape }}</pre></details>
+        {% if entry.abstract %}
+          <details>
+            <summary>Abstract</summary>
+            <p>{{ entry.abstract }}</p>
+          </details>
+        {% endif %}
+        <details>
+          <summary>BibTeX</summary>
+          <pre>{{ entry.bibtex | hideCustomBibtex | escape }}</pre>
+        </details>
       {% endunless %}
     </div>
   </div>

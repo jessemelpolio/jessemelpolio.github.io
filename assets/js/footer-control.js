@@ -1,5 +1,5 @@
-document.addEventListener('DOMContentLoaded', function() {
-  const footer = document.querySelector('footer.fixed-bottom');
+document.addEventListener("DOMContentLoaded", function () {
+  const footer = document.querySelector("footer.fixed-bottom");
   if (!footer) return;
 
   let lastScrollTop = 0;
@@ -7,9 +7,9 @@ document.addEventListener('DOMContentLoaded', function() {
   let footerTimeout;
 
   function showFooter() {
-    footer.classList.add('footer-visible');
+    footer.classList.add("footer-visible");
     isFooterVisible = true;
-    
+
     // Auto-hide after 3 seconds of no scrolling
     clearTimeout(footerTimeout);
     footerTimeout = setTimeout(() => {
@@ -18,17 +18,17 @@ document.addEventListener('DOMContentLoaded', function() {
   }
 
   function hideFooter() {
-    footer.classList.remove('footer-visible');
+    footer.classList.remove("footer-visible");
     isFooterVisible = false;
     clearTimeout(footerTimeout);
   }
 
   // Show footer when scrolling up or reaching bottom
-  window.addEventListener('scroll', function() {
+  window.addEventListener("scroll", function () {
     const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
     const windowHeight = window.innerHeight;
     const documentHeight = document.documentElement.scrollHeight;
-    
+
     // Show footer when scrolling up
     if (scrollTop < lastScrollTop && scrollTop > 100) {
       showFooter();
@@ -46,7 +46,7 @@ document.addEventListener('DOMContentLoaded', function() {
   });
 
   // Show footer on mouse hover near bottom
-  window.addEventListener('mousemove', function(e) {
+  window.addEventListener("mousemove", function (e) {
     const windowHeight = window.innerHeight;
     if (e.clientY > windowHeight - 100) {
       showFooter();
@@ -55,4 +55,4 @@ document.addEventListener('DOMContentLoaded', function() {
 
   // Initially hide the footer
   hideFooter();
-}); 
+});

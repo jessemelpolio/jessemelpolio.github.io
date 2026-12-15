@@ -3,7 +3,10 @@ layout: academic
 ---
 <section class="profile" aria-labelledby="name">
   <div class="identity">
-    <h1 id="name">{{ site.title }} <span lang="zh-Hans">朱臻</span></h1>
+    <h1 id="name">
+      {{ site.title }}
+      <span lang="zh-Hans">朱臻</span>
+    </h1>
     <p class="role">{{ page.identification | replace: 'Google DeepMind', 'Google&nbsp;DeepMind' }}</p>
   </div>
   <picture class="portrait">
@@ -15,11 +18,26 @@ layout: academic
   </picture>
   <div class="bio">{{ content }}</div>
   <div class="contacts">
-    <a href="mailto:{{ site.email | encode_email }}"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg>Email</a>
-    <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m1 9 11-6 11 6-11 6zM5 12v5q7 6 14 0v-5m3-2v7"/></svg>Google Scholar</a>
+    <a href="mailto:{{ site.email | encode_email }}">
+      <svg aria-hidden="true" viewBox="0 0 24 24">
+        <rect x="2" y="4" width="20" height="16" rx="2.5"/><path d="m3 6 9 7 9-7"/>
+      </svg>
+      Email</a
+    >
+    <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}">
+      <svg aria-hidden="true" viewBox="0 0 24 24">
+        <path d="m1 9 11-6 11 6-11 6zM5 12v5q7 6 14 0v-5m3-2v7"/>
+      </svg>
+      Google Scholar</a
+    >
     <a href="https://github.com/{{ site.github_username }}"><i aria-hidden="true" class="github"></i>GitHub</a>
     <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}/"><i aria-hidden="true" class="linkedin"></i>LinkedIn</a>
-    <a href="{{ '/cv/' | relative_url }}"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 2h10l4 4v16H5zM14 2v5h5M8 11h8m-8 4h8m-8 3h5"/></svg>CV</a>
+    <a href="{{ '/cv/' | relative_url }}">
+      <svg aria-hidden="true" viewBox="0 0 24 24">
+        <path d="M5 2h10l4 4v16H5zM14 2v5h5M8 11h8m-8 4h8m-8 3h5"/>
+      </svg>
+      CV</a
+    >
   </div>
 </section>
 

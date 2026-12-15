@@ -40,7 +40,7 @@
 
 "TMLR":
   url: https://jmlr.org/tmlr/
-  color: "#ffffff" 
+  color: "#ffffff"
   text_color: "#ea580c"
   border: true
 

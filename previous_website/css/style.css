@@ -435,7 +435,9 @@ body td {
 @font-face {
   font-style: normal;
   font-family: "Meslo LG";
-  src: local("Meslo LG S"), url("../lib/meslo-LG/MesloLGS-Regular.ttf") format("truetype");
+  src:
+    local("Meslo LG S"),
+    url("../lib/meslo-LG/MesloLGS-Regular.ttf") format("truetype");
 }
 .col-lg-1,
 .col-lg-10,
@@ -1117,7 +1119,10 @@ body td {
   margin-left: 0;
 }
 .card {
-  font: 16px/1.5 'Helvetica Neue', Helvetica, sans-serif;
+  font:
+    16px/1.5 "Helvetica Neue",
+    Helvetica,
+    sans-serif;
   position: relative;
   display: inline-block;
   vertical-align: middle;

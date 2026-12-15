@@ -4,7 +4,7 @@
 
 title: Zhen Zhu # the website title (if blank, full name will be used instead)
 first_name: Zhen
-middle_name: 
+middle_name:
 last_name: Zhu
 email: zhenzhu4@illinois.edu
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
@@ -73,7 +73,7 @@ og_image: # The site-wide (default for all links) Open Graph preview image
 acm_id: # your dl.acm.org/profile/id
 blogger_url: # your blogger URL
 bluesky_url: # your bluesky URL
-dblp_url:  # your DBLP profile url
+dblp_url: # your DBLP profile url
 discord_id: # your discord id (18-digit unique numerical identifier)
 facebook_id: # your facebook id
 flickr_id: # your flickr id
@@ -342,13 +342,7 @@ scholar:
     text_detection: "Text Detection & Recognition"
 
   # Order of categories (this will be respected in the grouping)
-  type_order: [
-    "Multimodal Learning",
-    "Continual Learning", 
-    "Image Generation",
-    "Computer Vision",
-    "Text Detection"
-  ]
+  type_order: ["Multimodal Learning", "Continual Learning", "Image Generation", "Computer Vision", "Text Detection"]
 
 # Display different badges withs stats for your publications
 # Customize badge behavior in _layouts/bib.liquid

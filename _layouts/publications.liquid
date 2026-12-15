@@ -1,0 +1,21 @@
+---
+layout: academic
+---
+<section class="archive">
+  <div class="section-head">
+    <h1>{{ page.title }}</h1>
+    <a class="more" href="https://scholar.google.com/citations?user={{ site.scholar_userid }}">Google Scholar ↗</a>
+  </div>
+  <div class="filters" hidden>
+    <input type="search" aria-label="Search publications" placeholder="Search by title, author, venue or year">
+    <select aria-label="Research area">
+      <option value="">All research areas</option>
+      <option value="Multimodal Learning">Multimodal learning</option>
+      <option value="Continual/Dynamic Learning">Continual learning</option>
+      <option value="Image Generation">Image generation</option>
+      <option value="Detection/Segmentation">Detection and segmentation</option>
+    </select>
+  </div>
+  <p class="empty" role="status" hidden>No matching papers. <button type="button">Clear filters</button></p>
+  {% bibliography --template paper --group_by none %}
+</section>

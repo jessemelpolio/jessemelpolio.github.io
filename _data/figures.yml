@@ -1,0 +1,25 @@
+# Figure sources are recorded alongside the local copies for future updates.
+xiao2026retoken:
+  image: retoken.png
+  source: https://arxiv.org/html/2607.28627v2/retoken_training.svg
+  alt: How ReToken learns to retrieve visual tokens while generating an answer.
+jain2026alphawise:
+  image: alphawise.png
+  source: https://arxiv.org/html/2607.15094v2/alphawise_method.png
+  alt: The three training stages of AlphaWiSE, including how the model combines weights across tasks.
+zhu2025multimodal:
+  image: skills.png
+  source: https://arxiv.org/html/2510.08564v3/counting_caption_viz.png
+  alt: Examples of counting and captioning after tuning the MLP or the self-attention projections.
+kaplan2026hallucinations:
+  image: hallucinations.png
+  source: https://arxiv.org/html/2604.15574v3/figures/fig1_hallucinations_frameingV6.png
+  alt: How semantic overlap between new and existing facts affects hallucinations after fine-tuning.
+cho2025zero:
+  image: illuminate.png
+  source: https://arxiv.org/html/2412.13401v4/arxiv-teasure.png
+  alt: Low-light photographs of a candle enhanced with four different methods.
+bao2026unigenar:
+  image: unigen.png
+  source: https://arxiv.org/html/2607.24157v1/fig-compare.png
+  alt: Results from UniGen-AR and specialized models on generation, depth estimation, restoration and editing.

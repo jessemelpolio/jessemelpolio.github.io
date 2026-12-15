@@ -1,117 +1,78 @@
 ---
-layout: default
+layout: academic
 ---
-{% unless site.data.resume %}
-  <div class="post">
-    <header class="post-header">
-      <h1 class="post-title">
-        {{ page.title }}
-        {% if page.cv_pdf %}
-          <a
-            href="{{ page.cv_pdf | prepend: 'assets/pdf/' | relative_url}}"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="float-right"
-            ><i class="fa-solid fa-file-pdf"></i
-          ></a>
-        {% endif %}
-      </h1>
-      {% if page.description %}
-        <p class="post-description">{{ page.description }}</p>
-      {% endif %}
-    </header>
-
-    <article>
-      <div class="cv">
-        {% for entry in site.data.cv %}
-          <a class="anchor" id="{{ entry.title }}"></a>
-          <div class="card mt-3 p-3">
-            <h3 class="card-title font-weight-medium">{{ entry.title }}</h3>
-            <div>
-              {% if entry.type == 'list' %}
-                {% include cv/list.liquid %}
-              {% elsif entry.type == 'map' %}
-                {% include cv/map.liquid %}
-              {% elsif entry.type == 'nested_list' %}
-                {% include cv/nested_list.liquid %}
-              {% elsif entry.type == 'time_table' %}
-                {% include cv/time_table.liquid %}
-              {% elsif entry.type == 'list_groups' %}
-                {% include cv/list_groups.liquid %}
-              {% else %}
-                {{ entry.contents }}
-              {% endif %}
-            </div>
-          </div>
-        {% endfor %}
-      </div>
-    </article>
+{% assign cv = site.data.resume %}
+<article class="cv">
+  <div class="section-head">
+    <h1>{{ cv.basics.name }} · CV</h1>
+    <a class="more" href="{{ '/assets/pdf/' | append: page.cv_pdf | relative_url }}" download>Download PDF ↓</a>
   </div>
-{% else %}
-  <div class="post">
-    <header class="post-header">
-      <h1 class="post-title">
-        {{ page.title }}
-        {% if page.cv_pdf %}
-          <a
-            href="{{ page.cv_pdf | prepend: 'assets/pdf/' | relative_url}}"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="float-right"
-            ><i class="fa-solid fa-file-pdf"></i
-          ></a>
-        {% endif %}
-      </h1>
-      {% if page.description %}
-        <p class="post-description">{{ page.description }}</p>
-      {% endif %}
-    </header>
+  <p class="role">{{ cv.basics.label }} · Gemini</p>
+  <p>{{ cv.basics.summary }}</p>
+  <p><a href="mailto:{{ site.email | encode_email }}">Email</a> · <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}">Google Scholar</a></p>
 
-    <article>
-      <div class="cv">
-        {% for data in site.data.resume %}
-          {% if site.jsonresume and site.jsonresume.size > 0 %}
-            {% unless site.jsonresume contains data[0] %}
-              {% continue %}
-            {% endunless %}
-          {% endif %}
-          {% if data[0] == 'meta' or data[1].size == 0 %} {% continue %} {% endif %}
-          <a class="anchor" id="{{ data[0] }}"></a>
-          <div class="card mt-3 p-3">
-            <h3 class="card-title font-weight-medium">{{ data[0] | capitalize }}</h3>
-            <div>
-              {% case data[0] %}
-                {% when 'basics' %}
-                  {% include resume/basics.liquid %}
-                {% when 'education' %}
-                  {% include resume/education.liquid %}
-                {% when 'work' %}
-                  {% include resume/work.liquid %}
-                {% when 'volunteer' %}
-                  {% include resume/volunteer.liquid %}
-                {% when 'projects' %}
-                  {% include resume/projects.liquid %}
-                {% when 'awards' %}
-                  {% include resume/awards.liquid %}
-                {% when 'skills' %}
-                  {% include resume/skills.liquid %}
-                {% when 'publications' %}
-                  {% include resume/publications.liquid %}
-                {% when 'languages' %}
-                  {% include resume/languages.liquid %}
-                {% when 'interests' %}
-                  {% include resume/interests.liquid %}
-                {% when 'certificates' %}
-                  {% include resume/certificates.liquid %}
-                {% when 'references' %}
-                  {% include resume/references.liquid %}
-                {% else %}
+  <h2>Experience</h2>
+  {% for job in cv.work %}
+    <div class="dated">
+      <span>{{ job.startDate | date: '%b %Y' }} – {% if job.endDate %}{{ job.endDate | date: '%b %Y' }}{% else %}present{% endif %}</span>
+      <div><a href="{{ job.url }}">{{ job.name }}</a><p>{{ job.position }}</p></div>
+    </div>
+  {% endfor %}
 
-              {% endcase %}
-            </div>
-          </div>
-        {% endfor %}
-      </div>
-    </article>
+  <h2>Education</h2>
+  {% for school in cv.education %}
+    <div class="dated">
+      <span>{{ school.startDate | slice: 0, 4 }} – {{ school.endDate | slice: 0, 4 }}</span>
+      <div><a href="{{ school.url }}">{{ school.institution | split: ',' | first }}</a><p>{{ school.summary }}</p></div>
+    </div>
+  {% endfor %}
+
+  <div class="section-head">
+    <h2>Recent work</h2>
+    <a class="more" href="{{ '/publications/' | relative_url }}">All publications →</a>
   </div>
-{% endunless %}
+  {% for paper in cv.publications limit: 6 %}
+    <div class="dated"><span>{{ paper.publisher }}</span><div><a href="{{ paper.url }}">{{ paper.name }}</a></div></div>
+  {% endfor %}
+
+  <h2>Selected honors</h2>
+  {% for award in cv.awards limit: 4 %}
+    <div class="dated">
+      <span>{{ award.date | slice: 0, 4 }}</span>
+      <div>{{ award.title }}{% if award.awarder != '' %}, {{ award.awarder }}{% endif %}</div>
+    </div>
+  {% endfor %}
+
+  <h2 id="collaborations">Collaborations</h2>
+  {% assign groups = 'current,former_mentee' | split: ',' %}
+  {% for group in groups %}
+    <div class="dated">
+      <span>{% if group == 'current' %}Collaborators{% else %}Former mentees{% endif %}</span>
+      <div>
+        {%- assign first = true -%}
+        {%- for family in site.data.coauthors -%}
+          {%- for person in family[1] -%}
+            {%- if person.collaboration_type == group -%}
+              {%- unless first -%}, {% endunless -%}
+              <a href="{{ person.url }}">{{ person.firstname[0] }}&nbsp;{{ family[0] | capitalize }}</a>
+              {%- assign first = false -%}
+            {%- endif -%}
+          {%- endfor -%}
+        {%- endfor -%}
+      </div>
+    </div>
+  {% endfor %}
+
+  <h2 id="service">Academic service</h2>
+  {% assign service = site.data.service %}
+  <div class="dated">
+    <span>Co-organizer</span>
+    <div>{% for event in service.organizing %}<a href="{{ event.url }}">{{ event.name }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</div>
+  </div>
+  <div class="dated">
+    <span>Conference reviewer</span><div>{{ service.reviewing.conferences | join: ', ' }}</div>
+  </div>
+  <div class="dated">
+    <span>Journal reviewer</span><div>{{ service.reviewing.journals | join: ', ' }}</div>
+  </div>
+</article>

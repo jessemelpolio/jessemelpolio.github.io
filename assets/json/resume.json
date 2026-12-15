@@ -1,17 +1,15 @@
 {
   "basics": {
     "name": "Zhen Zhu",
-    "label": "Researcher, Google DeepMind",
+    "label": "Research Engineer at Google DeepMind",
     "image": "",
     "email": "zhenzhu4@illinois.edu",
     "website": "https://zzhu.vision",
-    "summary": "Researcher at Google DeepMind (joined Dec 2025) specializing in continual perception, recognition, understanding, and prediction. Previously completed a CS Ph.D. at the University of Illinois at Urbana-Champaign (UIUC). Research interests include efficient continual learning, personal AI agents, image generation, and emerging properties of large models, with a strong background in fundamental vision tasks such as object detection and semantic segmentation.",
+    "summary": "My research focuses on visual coding as a path toward physical intelligence. My broader interests include continual learning, multimodal models, and controllable image generation.",
     "location": {
-      "address": "201 N. Goodwin Avenue, MC-258",
-      "postalCode": "61801",
-      "city": "Urbana",
+      "city": "Mountain View",
       "countryCode": "US",
-      "region": "Illinois"
+      "region": "California"
     },
     "profiles": [
       {
@@ -25,81 +23,304 @@
         "url": "https://www.linkedin.com/in/zhen-zhu-8081b3203/"
       },
       {
-        "network": "Github",
+        "network": "GitHub",
         "username": "jessemelpolio",
         "url": "https://github.com/jessemelpolio"
       }
     ]
   },
+  "work": [
+    {
+      "name": "Google DeepMind",
+      "position": "Research Engineer, Gemini",
+      "url": "https://deepmind.google/",
+      "location": "Mountain View, CA",
+      "startDate": "2025-12-08",
+      "summary": "Visual coding and physical intelligence.",
+      "highlights": []
+    },
+    {
+      "name": "Google",
+      "position": "Research Intern",
+      "startDate": "2024-05-01",
+      "endDate": "2024-08-31",
+      "summary": "Studied how to stylize videos by modifying attention in text-to-video models without additional training.",
+      "highlights": [],
+      "url": "https://google.com"
+    },
+    {
+      "name": "Adobe Research",
+      "position": "Research Scientist Intern",
+      "startDate": "2023-05-01",
+      "endDate": "2023-08-31",
+      "summary": "Combined language and diffusion models to generate new training examples for visual recognition.",
+      "highlights": [],
+      "url": "https://adobe.com"
+    },
+    {
+      "name": "Adobe Research",
+      "position": "Research Scientist Intern",
+      "startDate": "2022-05-01",
+      "endDate": "2022-08-31",
+      "summary": "Developed a GAN that generates RGB images paired with depth maps or surface normals to train vision models.",
+      "highlights": [
+        "Published at WACV 2024."
+      ],
+      "url": "https://adobe.com"
+    },
+    {
+      "name": "ShanghaiTech",
+      "position": "Research Assistant",
+      "startDate": "2020-08-01",
+      "endDate": "2020-11-30",
+      "summary": "Engaged in human novel view synthesis and hair neural rendering under the supervision of Prof. Jingyi Yu. A paper accepted to ACM MM.",
+      "highlights": [
+        "Paper accepted to ACM MM"
+      ],
+      "url": "https://shanghaitech.edu.cn"
+    }
+  ],
   "education": [
     {
       "institution": "University of Illinois at Urbana-Champaign, United States",
       "area": "Computer Science",
       "studyType": "Ph.D.",
       "startDate": "2021-01-01",
-      "endDate": "2025-05-01",
+      "endDate": "2025-12",
       "score": "",
       "courses": [],
-      "summary": "Ph.D. student in Computer Science, Advisor: Derek Hoiem"
+      "summary": "Ph.D. in Computer Science, advised by Derek Hoiem.",
+      "url": "https://illinois.edu/"
     },
     {
       "institution": "Huazhong University of Science and Technology, China",
       "area": "Computer Vision and Deep Learning",
-      "studyType": "Master",
+      "studyType": "Master’s degree",
       "startDate": "2017-09-01",
       "endDate": "2020-06-01",
       "score": "",
       "courses": [],
-      "summary": "Master's degree in Computer Vision and Deep Learning, supervised by Prof. Xiang Bai."
+      "summary": "Master's degree in Computer Vision and Deep Learning, supervised by Prof. Xiang Bai.",
+      "url": "https://english.hust.edu.cn/"
     },
     {
       "institution": "Huazhong University of Science and Technology, China",
-      "area": "Engineering",
+      "area": "Computer Science and Technology",
       "studyType": "Bachelor of Engineering",
       "startDate": "2013-09-01",
       "endDate": "2017-06-01",
       "score": "",
       "courses": [],
-      "summary": "Bachelor of Engineering in Computer Science and Technology."
+      "summary": "Bachelor of Engineering in Computer Science and Technology.",
+      "url": "https://english.hust.edu.cn/"
     }
   ],
   "publications": [
     {
+      "name": "ReToken: Improving Long-Context VLMs with Visual Retrieval Token",
+      "publisher": "NeurIPS 2026",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2607.28627",
+      "summary": "",
+      "authors": [
+        "Yao Xiao",
+        "Reuben Tan",
+        "Zhen Zhu",
+        "Yuqun Wu",
+        "Jianfeng Gao",
+        "Derek Hoiem"
+      ]
+    },
+    {
+      "name": "AlphaWiSE: Adaptive Weight Interpolation for Continual Multimodal Representation Learning",
+      "publisher": "TMLR 2026",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2607.15094",
+      "summary": "",
+      "authors": [
+        "Sarthak Jain",
+        "Qiran Hu",
+        "Zhen Zhu",
+        "Yaoyao Liu"
+      ]
+    },
+    {
+      "name": "How to Teach Large Multimodal Models New Skills",
+      "publisher": "ECCV 2026",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2510.08564",
+      "summary": "Spotlight",
+      "authors": [
+        "Zhen Zhu",
+        "Yiming Gong",
+        "Yao Xiao",
+        "Yaoyao Liu",
+        "Derek Hoiem"
+      ]
+    },
+    {
+      "name": "Why Fine-Tuning Encourages Hallucinations and How to Fix It",
+      "publisher": "COLM 2026",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2604.15574",
+      "summary": "",
+      "authors": [
+        "Guy Kaplan",
+        "Zorik Gekhman",
+        "Zhen Zhu",
+        "Yuval Reif",
+        "Lotem Rozner",
+        "Swabha Swayamdipta",
+        "Derek Hoiem",
+        "Roy Schwartz"
+      ]
+    },
+    {
+      "name": "MR. Illuminate: Zero-Shot Low-Light Image Enhancement with Diffusion Prior",
+      "publisher": "CVPR 2026",
+      "releaseDate": "2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Cho_MR._Illuminate_Zero-Shot_Low-Light_Image_Enhancement_with_Diffusion_Prior_CVPR_2026_paper.pdf",
+      "summary": "",
+      "authors": [
+        "Joshua Cho",
+        "Sara Aghajanzadeh",
+        "Zhen Zhu",
+        "David Forsyth"
+      ]
+    },
+    {
+      "name": "UniGen-AR: Unifying Visual Generation with Auto-Regressive Modeling",
+      "publisher": "arXiv 2026",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2607.24157",
+      "summary": "",
+      "authors": [
+        "Zhipeng Bao",
+        "Zhen Zhu",
+        "Nupur Kumari",
+        "Anurag Bagchi",
+        "Yu-Xiong Wang",
+        "Pavel Tokmakov",
+        "Martial Hebert"
+      ]
+    },
+    {
+      "name": "TextRegion: Text-Aligned Region Tokens from Frozen Image-Text Models",
+      "publisher": "TMLR 2025",
+      "releaseDate": "2025",
+      "url": "https://openreview.net/forum?id=KZLmkL62M4",
+      "summary": "",
+      "authors": [
+        "Yao Xiao",
+        "Qiqian Fu",
+        "Heyi Tao",
+        "Yuqun Wu",
+        "Zhen Zhu",
+        "Derek Hoiem"
+      ]
+    },
+    {
+      "name": "Training-Free Geometric Image Editing on Diffusion Models",
+      "publisher": "ICCV 2025",
+      "releaseDate": "2025",
+      "url": "https://arxiv.org/abs/2507.23300",
+      "summary": "Joint first author.",
+      "authors": [
+        "Hanshen Zhu",
+        "Zhen Zhu",
+        "Kaile Zhang",
+        "Yiming Gong",
+        "Yuliang Liu",
+        "Xiang Bai"
+      ]
+    },
+    {
+      "name": "InstantEdit: Text-Guided Few-Step Image Editing with Piecewise Rectified Flow",
+      "publisher": "ICCV 2025",
+      "releaseDate": "2025",
+      "url": "https://arxiv.org/abs/2508.06033",
+      "summary": "",
+      "authors": [
+        "Yiming Gong",
+        "Zhen Zhu",
+        "Minjia Zhang"
+      ]
+    },
+    {
+      "name": "MIRACLE: An Online, Explainable Multimodal Interactive Concept Learning System",
+      "publisher": "ACM Multimedia 2024",
+      "releaseDate": "2024",
+      "url": "https://openreview.net/forum?id=dqmhErGul0",
+      "summary": "",
+      "authors": [
+        "Ansel Blume",
+        "Khanh Duy Nguyen",
+        "Zhenhailong Wang",
+        "Yangyi Chen",
+        "Michal Shlapentokh-Rothman",
+        "Xiaomeng Jin",
+        "Jeonghwan Kim",
+        "Zhen Zhu",
+        "Jiateng Liu",
+        "Kuan-Hao Huang",
+        "Mankeerat Sidhu",
+        "Xuanming Zhang",
+        "Vivian Liu",
+        "Raunak Sinha",
+        "Te-Lin Wu",
+        "Abhay Zala",
+        "Elias Stengel-Eskin",
+        "Da Yin",
+        "Yao Xiao",
+        "Utkarsh Mall",
+        "Zhou Yu",
+        "Kai-Wei Chang",
+        "Camille Cobb",
+        "Karrie Karahalios",
+        "Lydia Chilton",
+        "Mohit Bansal",
+        "Nanyun Peng",
+        "Carl Vondrick",
+        "Derek Hoiem",
+        "Heng Ji"
+      ]
+    },
+    {
       "name": "Anytime Continual Learning for Open Vocabulary Classification",
       "publisher": "ECCV 2024",
       "releaseDate": "2024",
-      "website": "",
-      "summary": "Oral presentation on Anytime Continual Learning for Open Vocabulary Classification.",
+      "summary": "Oral presentation.",
       "authors": [
         "Zhen Zhu",
-        "Nick Gong",
+        "Yiming Gong",
         "Derek Hoiem"
-      ]
+      ],
+      "url": "https://arxiv.org/abs/2409.08518"
     },
     {
       "name": "Continual Learning in Open-vocabulary Classification with Complementary Memory Systems",
       "publisher": "TMLR 2024",
       "releaseDate": "2024",
-      "website": "https://openreview.net/forum?id=6j5M75iK3a&noteId=0ABvrBz6Rg",
       "summary": "",
       "authors": [
         "Zhen Zhu",
         "Weijie Lyu",
         "Yao Xiao",
         "Derek Hoiem"
-      ]
+      ],
+      "url": "https://openreview.net/forum?id=6j5M75iK3a&noteId=0ABvrBz6Rg"
     },
     {
       "name": "Survey on Memory-Augmented Neural Networks: Cognitive Insights to AI Applications.",
-      "publisher": "Arxiv",
+      "publisher": "arXiv",
       "releaseDate": "2023",
-      "website": "https://arxiv.org/pdf/2312.06141.pdf",
       "summary": "Survey on Memory-Augmented Neural Networks with cognitive insights to AI applications.",
       "authors": [
         "Khosla Savya",
         "Zhen Zhu",
         "Yifie He"
-      ]
+      ],
+      "url": "https://arxiv.org/pdf/2312.06141.pdf"
     },
     {
       "name": "Comparing Human Object Learning with Deep Neural Networks",
@@ -116,7 +337,7 @@
     },
     {
       "name": "SingleInsert: Inserting New Concepts from a Single Image into Text-to-Image Models for Flexible Editing",
-      "publisher": "Under review 2023",
+      "publisher": "arXiv 2023",
       "releaseDate": "2023",
       "url": "https://arxiv.org/abs/2310.08094",
       "summary": "",
@@ -177,7 +398,7 @@
       "name": "Progressive and Aligned Pose Attention Transfer for Person Image Generation",
       "publisher": "TPAMI 2021",
       "releaseDate": "2021",
-      "url": "https://arxiv.org/abs/2103.11622.pdf",
+      "url": "https://arxiv.org/abs/2103.11622",
       "summary": "",
       "authors": [
         "Zhen Zhu",
@@ -234,7 +455,7 @@
       ]
     },
     {
-      "name": "Semantically Mutil-modal Image Synthesis",
+      "name": "Semantically Multi-modal Image Synthesis",
       "publisher": "CVPR 2020",
       "releaseDate": "2020",
       "url": "https://arxiv.org/abs/2003.12697",
@@ -351,50 +572,25 @@
       ]
     }
   ],
-  "work": [
-    {
-      "name": "Google Inc.",
-      "position": "Research Intern",
-      "website": "https://google.com",
-      "startDate": "2024-05-01",
-      "endDate": "2024-08-31",
-      "summary": "Worked on text-to-video generation projects.",
-      "highlights": []
-    },
-    {
-      "name": "Adobe Inc.",
-      "position": "Research Scientist Intern",
-      "website": "https://adobe.com",
-      "startDate": "2023-05-01",
-      "endDate": "2023-08-31",
-      "summary": "Bridged LLMs and Diffusion models to create a dynamic system for automatic and continual data generation to improve discriminative task performance.",
-      "highlights": []
-    },
-    {
-      "name": "Adobe Inc.",
-      "position": "Research Scientist Intern",
-      "website": "https://adobe.com",
-      "startDate": "2022-05-01",
-      "endDate": "2022-08-31",
-      "summary": "Created a unified GAN framework for generating multiple image analyses with RGB images simultaneously and demonstrated the model's effectiveness in generating datasets for downstream tasks such as depth and normal estimation. Paper accepted to WACV 2024.",
-      "highlights": [
-        "Paper accepted to WACV 2024"
-      ]
-    },
-    {
-      "name": "ShanghaiTech",
-      "position": "Research Assistant",
-      "website": "https://shanghaitech.edu.cn",
-      "startDate": "2020-08-01",
-      "endDate": "2020-11-30",
-      "summary": "Engaged in human novel view synthesis and hair neural rendering under the supervision of Prof. Jingyi Yu. A paper accepted to ACM MM.",
-      "highlights": [
-        "Paper accepted to ACM MM"
-      ]
-    }
-  ],
-  "volunteer": [],
   "awards": [
+    {
+      "title": "Doctoral Consortium",
+      "date": "2025-10",
+      "awarder": "ICCV",
+      "url": "https://iccv.thecvf.com/"
+    },
+    {
+      "title": "Outstanding Reviewer",
+      "date": "2025-06",
+      "awarder": "CVPR",
+      "url": "https://cvpr.thecvf.com/"
+    },
+    {
+      "title": "PhD Dissertation Travel Grant",
+      "date": "2024-12",
+      "awarder": "University of Illinois Urbana-Champaign",
+      "url": "https://grad.illinois.edu/"
+    },
     {
       "title": "Mavis Future Faculty Fellowship",
       "date": "2024-08",
@@ -480,8 +676,9 @@
       "summary": ""
     }
   ],
-  "certificates": [],
   "skills": [],
+  "volunteer": [],
+  "certificates": [],
   "languages": [],
   "interests": [],
   "references": [],

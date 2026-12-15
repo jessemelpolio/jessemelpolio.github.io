@@ -1,9 +1,36 @@
-@article{zhu2025multimodal,
-  abbr={Under Review},
-  title={How To Teach Large Multimodal Models New Tricks?},
+@inproceedings{xiao2026retoken,
+  abbr={NeurIPS},
+  title={ReToken: Improving Long-Context VLMs with Visual Retrieval Token},
+  author={Xiao, Yao and Tan, Reuben and Zhu, Zhen and Wu, Yuqun and Gao, Jianfeng and Hoiem, Derek},
+  booktitle={Advances in Neural Information Processing Systems},
+  year={2026},
+  displayorder={1},
+  category={Multimodal Learning},
+  arxiv={2607.28627},
+  code={https://github.com/avaxiao/ReToken}
+}
+
+@article{jain2026alphawise,
+  abbr={TMLR},
+  title={AlphaWiSE: Adaptive Weight Interpolation for Continual Multimodal Representation Learning},
+  author={Jain, Sarthak and Hu, Qiran and Zhu, Zhen and Liu, Yaoyao},
+  journal={Transactions on Machine Learning Research},
+  year={2026},
+  displayorder={2},
+  category={Multimodal Learning, Continual/Dynamic Learning},
+  arxiv={2607.15094},
+  code={https://github.com/cvml-illinois/AlphaWiSE},
+  website={https://alphawise.cvmlgroup.web.illinois.edu/}
+}
+
+@inproceedings{zhu2025multimodal,
+  abbr={ECCV},
+  title={How to Teach Large Multimodal Models New Skills},
   author={Zhu, Zhen and Gong, Yiming and Xiao, Yao and Liu, Yaoyao and Hoiem, Derek},
-  journal={Under review},
-  year={2025},
+  booktitle={European Conference on Computer Vision},
+  award={Spotlight},
+  year={2026},
+  displayorder={3},
   category={Multimodal Learning, Continual/Dynamic Learning},
   abstract={How can we teach large multimodal models (LMMs) new skills without erasing prior abilities? We study sequential fine-tuning on five target skills while monitoring general ability on eight held-out benchmarks across three model families. We observe that apparent "forgetting" on held-out tasks after narrow fine-tuning can partly recover at later stages. We trace this behavior to a measurable shift in the output token distribution, manifested through a simple counting-bias probe that co-varies with forgetting. Guided by this picture, we identify two simple, robust tuning recipes that learn strongly while limiting drift: (i) updating only the self-attention projection layers, and (ii) updating only the MLP Gate&Up while freezing the Down projection. Across models and tasks, these choices deliver strong target gains while largely preserving held-out performance. },
   bibtex_show={true},
@@ -13,11 +40,51 @@
   selected={true}
 }
 
+@inproceedings{kaplan2026hallucinations,
+  abbr={COLM},
+  title={Why Fine-Tuning Encourages Hallucinations and How to Fix It},
+  author={Kaplan, Guy and Gekhman, Zorik and Zhu, Zhen and Reif, Yuval and Rozner, Lotem and Swayamdipta, Swabha and Hoiem, Derek and Schwartz, Roy},
+  booktitle={Conference on Language Modeling},
+  code={https://github.com/schwartz-lab-NLP/finetuning-hallucinations},
+  year={2026},
+  displayorder={4},
+  category={Continual/Dynamic Learning},
+  html={https://arxiv.org/abs/2604.15574},
+  bibtex_show={true}
+}
+
+@inproceedings{cho2025zero,
+  abbr={CVPR},
+  title={MR. Illuminate: Zero-Shot Low-Light Image Enhancement with Diffusion Prior},
+  author={Cho, Joshua and Aghajanzadeh, Sara and Zhu, Zhen and Forsyth, David},
+  booktitle={IEEE/CVF Conference on Computer Vision and Pattern Recognition},
+  code={https://github.com/joshua-cho-story/MR-Illuminate},
+  year={2026},
+  displayorder={5},
+  category={Image Generation},
+  arxiv={2412.13401},
+  pdf={https://openaccess.thecvf.com/content/CVPR2026/papers/Cho_MR._Illuminate_Zero-Shot_Low-Light_Image_Enhancement_with_Diffusion_Prior_CVPR_2026_paper.pdf},
+  abstract={In this paper, we present a simple yet highly effective "free lunch" solution for low-light image enhancement (LLIE), which aims to restore low-light images as if acquired in well-illuminated environments. Our method necessitates no optimization, training, fine-tuning, text conditioning, or hyperparameter adjustments, yet it consistently reconstructs low-light images with superior fidelity. Specifically, we leverage a pre-trained text-to-image diffusion prior, learned from training on a large collection of natural images, and the features present in the model itself to guide the inference, in contrast to existing methods that depend on customized constraints. Comprehensive quantitative evaluations demonstrate that our approach outperforms SOTA methods on established datasets, while qualitative analyses indicate enhanced color accuracy and the rectification of subtle chromatic deviations. Furthermore, additional experiments reveal that our method, without any modifications, achieves SOTA-comparable performance in the auto white balance (AWB) task.},
+  bibtex_show={true}
+}
+
+@article{bao2026unigenar,
+  abbr={arXiv},
+  title={UniGen-AR: Unifying Visual Generation with Auto-Regressive Modeling},
+  author={Bao, Zhipeng and Zhu, Zhen and Kumari, Nupur and Bagchi, Anurag and Wang, Yu-Xiong and Tokmakov, Pavel and Hebert, Martial},
+  journal={arXiv preprint arXiv:2607.24157},
+  year={2026},
+  displayorder={6},
+  category={Image Generation, Multimodal Learning},
+  arxiv={2607.24157},
+  website={https://zpbao.github.io/projects/unigenar/}
+}
+
 @article{xiao2025textregion,
-  abbr={Under Review},
+  abbr={TMLR},
   title={TextRegion: Text-Aligned Region Tokens from Frozen Image-Text Models},
   author={Xiao, Yao and Fu, Qiqian and Tao, Heyi and Wu, Yuqun and Zhu, Zhen and Hoiem, Derek},
-  journal={Under review},
+  journal={Transactions on Machine Learning Research},
   year={2025},
   category={Multimodal Learning, Detection/Segmentation},
   arxiv={2505.23769},
@@ -25,21 +92,8 @@
   abstract={Image-text models excel at image-level tasks but struggle with detailed visual understanding. While these models provide strong visual-language alignment, segmentation models like SAM2 offer precise spatial boundaries for objects. To this end, we propose TextRegion, a simple, effective and training-free framework that combines the strengths of image-text models and SAM2 to generate powerful text-aligned region tokens. These tokens enable detailed visual understanding while preserving open-vocabulary capabilities. They can be directly applied to various downstream tasks, including open-world semantic segmentation, referring expression comprehension, and grounding. We conduct extensive evaluations and consistently achieve superior or competitive performance compared to state-of-the-art training-free methods. Additionally, our framework is compatible with many image-text models, making it highly practical and easily extensible as stronger models emerge.},
   bibtex_show={true},
   selected={true},
-  html={https://arxiv.org/abs/2505.23769},
+  html={https://openreview.net/forum?id=KZLmkL62M4},
   preview={https://s2.loli.net/2025/08/05/F1jHl4MV7eSWAto.png}
-}
-
-@article{cho2025zero,
-  abbr={Under Review},
-  title={Zero-Shot Low Light Image Enhancement with Diffusion Prior},
-  author={Cho, Joshua and Aghajanzadeh, Sara and Zhu, Zhen and Forsyth, D.A.},
-  journal={Under review},
-  year={2025},
-  category={Image Generation},
-  arxiv={2412.13401},
-  html={https://arxiv.org/abs/2412.13401},
-  abstract={In this paper, we present a simple yet highly effective "free lunch" solution for low-light image enhancement (LLIE), which aims to restore low-light images as if acquired in well-illuminated environments. Our method necessitates no optimization, training, fine-tuning, text conditioning, or hyperparameter adjustments, yet it consistently reconstructs low-light images with superior fidelity. Specifically, we leverage a pre-trained text-to-image diffusion prior, learned from training on a large collection of natural images, and the features present in the model itself to guide the inference, in contrast to existing methods that depend on customized constraints. Comprehensive quantitative evaluations demonstrate that our approach outperforms SOTA methods on established datasets, while qualitative analyses indicate enhanced color accuracy and the rectification of subtle chromatic deviations. Furthermore, additional experiments reveal that our method, without any modifications, achieves SOTA-comparable performance in the auto white balance (AWB) task.},
-  bibtex_show={true}
 }
 
 @article{zhu2025training,
@@ -52,7 +106,7 @@
   additional_info={*Joint first author},
   abstract={We tackle the problem of geometric image editing, where an object within an image is repositioned, reoriented, or reshaped while preserving overall scene coherence. Previous diffusion-based editing methods often attempt to handle all relevant subtasks in a single step, which proves difficult when transformations become large or structurally complex. We address this by proposing a decoupled pipeline that separates object transformation, source region inpainting, and target region refinement. Both inpainting and refinement are implemented using a training-free diffusion approach, FreeFine. In experiments on our new GeoBench benchmark, which contains both 2D and 3D editing scenarios, FreeFine outperforms state-of-the-art alternatives in image fidelity and edit precision, especially under demanding transformations.},
   bibtex_show={true},
-  html={https://www.arxiv.org/abs/2507.23300},
+  html={https://arxiv.org/abs/2507.23300},
   code={https://github.com/CIawevy/FreeFine},
   preview={https://s2.loli.net/2025/08/05/htIZvles9pjfg5E.png},
   selected={true}
@@ -60,6 +114,7 @@
 
 @article{gong2025instantedit,
   abbr={ICCV},
+  html={https://arxiv.org/abs/2508.06033},
   title={InstantEdit: Text-Guided Few-Step Image Editing with Piecewise Rectified Flow},
   author={Gong, Yiming and Zhu, Zhen and Zhang, Minjia},
   journal={ICCV},
@@ -76,7 +131,7 @@
   booktitle={ACM Multimedia},
   year={2024},
   category={Multimodal Learning},
-  html={https://openreview.net/forum?id=dqmhErGul0},
+  html={https://dl.acm.org/doi/10.1145/3664647.3684993},
   bibtex_show={true}
 }
 @article{zhu2024anytime,
@@ -88,7 +143,7 @@
   category={Multimodal Learning, Continual/Dynamic Learning},
   arxiv={2409.08518},
   award={Oral},
-  html={https://zzhu.vision/anytime_continual_learning/},
+  website={https://zzhu.vision/anytime_continual_learning/},
   code={https://github.com/jessemelpolio/AnytimeCL},
   video={https://youtu.be/gSOpLxQi8jg?si=Zhrhg7aXSqsFr9Gu},
   preview={https://s2.loli.net/2024/09/29/b2mCgAlS3r7y4Zk.png},
@@ -133,6 +188,7 @@
   title={Comparing Human Object Learning with Deep Neural Networks},
   author={Peng, Yinuo and Zhu, Zhen and Hoiem, Derek and Wang, Ranxiao Frances},
   journal={Journal of Vision},
+  html={https://jov.arvojournals.org/article.aspx?articleid=2791528},
   volume={23},
   number={9},
   pages={4984--4984},
@@ -353,6 +409,7 @@
 
 @inproceedings{liu2020wdnet,
   abbr={WACV},
+  html={https://openaccess.thecvf.com/content/WACV2021/html/Liu_WDNet_Watermark-Decomposition_Network_for_Visible_Watermark_Removal_WACV_2021_paper.html},
   title={WDNet: Watermark-Decomposition Network for Visible Watermark Removal},
   author={Liu, Yang and Zhu, Zhen and Bai, Xiang},
   booktitle={WACV},
@@ -364,6 +421,7 @@
 
 @article{xu2021facecontroller,
   abbr={AAAI},
+  arxiv={2102.11464},
   title={FaceController: Controllable Attribute Editing for Face in the Wild},
   author={Xu, Zhiliang and Yu, Xiyu and Hong, Zhibin and Zhu, Zhen and Han, Junyu and Liu, Jingtuo and Ding, Errui and Bai, Xiang},
   journal={AAAI},
@@ -374,6 +432,7 @@
 
 @article{xu2022mobilefaceswap,
   abbr={AAAI},
+  arxiv={2201.03808},
   title={MobileFaceSwap: A Lightweight Framework for Video Face Swapping},
   author={Xu, Zhiliang and Hong, Zhibin and Ding, Changxing and Zhu, Zhen and Han, Junyu and Liu, Jingtuo and Ding, Errui},
   journal={AAAI},

@@ -39,17 +39,25 @@
     {% if page.url == '/' %}</h3>{% else %}</h2>{% endif %}
     <p class="authors">
       {%- for author in entry.author_array -%}
-        {%- assign surname = author.last | downcase | remove_accents -%}
+        {%- assign surname = author.last | strip | downcase | remove_accents -%}
+        {%- assign given = author.first | strip | downcase -%}
         {%- assign author_url = null -%}
         {%- for person in site.data.coauthors[surname] -%}
-          {%- if person.firstname contains author.first -%}{%- assign author_url = person.url -%}{%- endif -%}
+          {%- for variant in person.firstname -%}
+            {%- assign candidate = variant | strip | downcase -%}
+            {%- if candidate == given -%}
+              {%- assign author_url = person.url -%}
+              {%- break -%}
+            {%- endif -%}
+          {%- endfor -%}
+          {%- if author_url -%}{%- break -%}{%- endif -%}
         {%- endfor -%}
         {%- unless forloop.first -%}, {% endunless -%}
         {%- capture full_name -%}{{ author.first }}&nbsp;{{ author.last }}{%- endcapture -%}
         {%- if author.first == site.first_name and author.last == site.last_name -%}
           <strong>{{ full_name }}</strong>
         {%- elsif author_url -%}
-          <a href="{{ author_url }}">{{ full_name }}</a>
+          <a href="{{ author_url | escape }}">{{ full_name }}</a>
         {%- else -%}
           {{ full_name }}
         {%- endif -%}

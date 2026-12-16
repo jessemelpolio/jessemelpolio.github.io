@@ -371,9 +371,11 @@ footer a {
   text-wrap: pretty;
 }
 .citation h2 a,
-.citation h3 a,
-.authors a {
+.citation h3 a {
   color: inherit;
+}
+.authors a {
+  color: color-mix(in srgb, var(--accent) 45%, var(--muted));
 }
 .citation a:hover {
   color: var(--accent);

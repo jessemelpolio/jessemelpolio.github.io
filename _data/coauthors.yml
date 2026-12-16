@@ -1,21 +1,27 @@
 "hoiem":
   - firstname: ["Derek"]
-    url: http://dhoiem.cs.illinois.edu/
+    url: https://dhoiem.cs.illinois.edu/
     description: "Ph.D. Advisor"
 
 "huang":
   - firstname: ["Tengteng"]
     url: https://scholar.google.com/citations?user=N70UBoUAAAAJ&hl=en
     description: "Computer Vision and Deep Learning"
+  - firstname: ["Kuan-Hao"]
+    url: https://kuanhaohuang.com/
+  - firstname: ["Hui"]
+    url: https://vcc.tech/~huihuang
 
 "bai":
   - firstname: ["Xiang"]
     url: https://xbai.vlrlab.net
     description: "Master's Advisor"
+  - firstname: ["Song"]
+    url: https://songbai.site/
 
 "xu":
   - firstname: ["Mengde"]
-    url: https://scholar.google.com/citations?user=C04zJHEAAAAJ&hl=en
+    url: https://mendelxu.github.io/
     description: "Computer Vision and Deep Learning"
   - firstname: ["Zhiliang"]
     url: https://seanseattle.github.io
@@ -24,11 +30,11 @@
 
 "shi":
   - firstname: ["Baoguang"]
-    url: https://scholar.google.com/citations?user=zDhPcpUAAAAJ&hl=en
+    url: https://www.microsoft.com/en-us/research/people/bashi/
 
 "cheng":
   - firstname: ["Wenqing"]
-    url: https://scholar.google.com/citations?user=sZL2R7YAAAAJ&hl=en
+    url: https://eic.hust.edu.cn/professor/chengwenqing/
 
 "li":
   - firstname: ["Xiangtai"]
@@ -40,20 +46,6 @@
   - firstname: ["Ansheng"]
     url: https://github.com/donnyyou
 
-# "zhao":
-#   - firstname: ["Houlong"]
-#     url: https://scholar.google.com/citations?user=KjQLROAAAAAJ&hl=en
-
-# "yang":
-#   - firstname: ["Maoke"]
-#     url: https://dblp.org/pid/210/5108.html
-#   - firstname: ["Kuiyuan"]
-#     url: https://scholar.google.com/citations?hl=en&user=g2gAY_0AAAAJ
-
-# "tong":
-#   - firstname: ["Yunhai"]
-#     url: https://scholar.google.com/citations?user=T4gqdPkAAAAJ&hl=zh-CN
-
 "zhou":
   - firstname: ["Yang"]
     url: https://zhouyangvcc.github.io
@@ -64,15 +56,15 @@
 
 "cohen-or":
   - firstname: ["Daniel"]
-    url: https://www.cs.tau.ac.il/~dcor/
+    url: https://danielcohenor.github.io/
 
 "xia":
   - firstname: ["Gui-Song"]
-    url: http://www.captain-whu.com/xia.html
+    url: https://jszy.whu.edu.cn/xiaguisong/en/index.htm
 
 "belongie":
   - firstname: ["Serge"]
-    url: https://www.belongielab.org
+    url: https://serge.belongie.com/
 
 "luo":
   - firstname: ["Jiebo"]
@@ -85,24 +77,34 @@
 "lyu":
   - firstname: ["Pengyuan"]
     url: https://scholar.google.com/citations?user=whvv9NgAAAAJ&hl=zh-CN
+  - firstname: ["Weijie"]
+    url: https://www.wlyu.me/
 
 "yao":
   - firstname: ["Cong"]
-    url: http://www.yao.vision/
+    url: https://cong-yao.weebly.com/
 
 "liu":
   - firstname: ["Wenyu"]
-    url: http://eic.hust.edu.cn/professor/liuwenyu/
+    url: https://eic.hust.edu.cn/professor/liuwenyu/
   - firstname: ["Yang"]
     url: https://mruil.github.io
     description: "Watermark Removal and Image Processing"
     collaboration_type: "former_mentee"
   - firstname: ["Yaoyao"]
     url: https://yaoyaoliu.web.illinois.edu
+  - firstname: ["Yuliang"]
+    url: https://www.yuliang-liu.com/
+  - firstname: ["Jiateng"]
+    url: https://lumos-jiateng.github.io/
+  - firstname: ["Vivian"]
+    url: https://vivian-liu.com/
+  - firstname: ["Jingtuo"]
+    url: https://mlanthology.org/authors/l/liu-jingtuo/
 
 "singh":
   - firstname: ["Krishna Kumar"]
-    url: http://krsingh.cs.ucdavis.edu/
+    url: https://krsingh.cs.ucdavis.edu/
 
 "shu":
   - firstname: ["Zhixin"]
@@ -120,17 +122,17 @@
 
 "wu":
   - firstname: ["Zijie"]
-    url: https://scholar.google.com.hk/citations?user=VVU574oAAAAJ&hl=zh-CN
+    url: https://jarrentwu1031.github.io/
     description: "Style Transfer and Generative Models"
     collaboration_type: "former_mentee"
-
-# "yu":
-#   - firstname: ["Chaohui"]
-#     url: https://scholar.google.com/citations?user=9rEQBo8AAAAJ&hl=en
+  - firstname: ["Yuqun"]
+    url: https://yuqunw.github.io/
+  - firstname: ["Te-Lin"]
+    url: https://telin0411.github.io/
 
 "gong":
   - firstname: ["Yiming"]
-    url: https://www.linkedin.com/in/yiming-gong-145776263
+    url: https://github.com/nickgong1
     description: "Machine Learning and Image Editing"
     collaboration_type: "former_mentee"
 
@@ -151,3 +153,237 @@
     url: https://zpbao.github.io
     description: "Multimodal Generation"
     collaboration_type: "current"
+
+"tan":
+  - firstname: ["Reuben"]
+    url: https://rxtan2.github.io/
+
+"gao":
+  - firstname: ["Jianfeng"]
+    url: https://www.microsoft.com/en-us/research/people/jfgao/
+
+"jain":
+  - firstname: ["Sarthak"]
+    url: https://www.linkedin.com/in/sarthakjain101/
+
+"hu":
+  - firstname: ["Qiran"]
+    url: https://edward-h26.github.io/
+
+"kaplan":
+  - firstname: ["Guy"]
+    url: https://guykap12.github.io/
+
+"gekhman":
+  - firstname: ["Zorik"]
+    url: https://zorikg.github.io/
+
+"reif":
+  - firstname: ["Yuval"]
+    url: https://schwartz-lab-huji.github.io/author/yuval-reif/
+
+"rozner":
+  - firstname: ["Lotem"]
+    url: https://schwartz-lab-huji.github.io/author/lotem-rozner/
+
+"swayamdipta":
+  - firstname: ["Swabha"]
+    url: https://swabhs.com/
+
+"schwartz":
+  - firstname: ["Roy"]
+    url: https://www.royschwartz.com/
+
+"aghajanzadeh":
+  - firstname: ["Sara"]
+    url: https://saraaghajanzadeh.github.io/
+
+"forsyth":
+  - firstname: ["David"]
+    url: http://luthuli.cs.uiuc.edu/~daf/
+
+"kumari":
+  - firstname: ["Nupur"]
+    url: https://nupurkmr9.github.io/
+
+"bagchi":
+  - firstname: ["Anurag"]
+    url: https://miccooper9.github.io/
+
+"wang":
+  - firstname: ["Yu-Xiong"]
+    url: https://yxw.cs.illinois.edu/
+  - firstname: ["Zhenhailong"]
+    url: https://mikewangwzhl.github.io/
+  - firstname: ["Ranxiao Frances"]
+    url: https://psychology.illinois.edu/directory/profile/wang18
+  - firstname: ["Fan"]
+    url: https://scholar.google.com/citations?user=WCRGTHsAAAAJ&hl=en
+  - firstname: ["Bofei"]
+    url: https://mlanthology.org/authors/w/wang-bofei/
+
+"tokmakov":
+  - firstname: ["Pavel"]
+    url: https://pvtokmakov.github.io/home/
+
+"hebert":
+  - firstname: ["Martial"]
+    url: https://www.ri.cmu.edu/directory/martial-hebert
+
+"zhang":
+  - firstname: ["Minjia"]
+    url: https://minjiazhang.github.io/
+  - firstname: ["Kaile"]
+    url: https://mlanthology.org/authors/z/zhang-kaile/
+  - firstname: ["Xuanming"]
+    url: https://billyzhang24kobe.github.io/
+  - firstname: ["Liangpei"]
+    url: https://zhangliangpei.cn/
+
+"fu":
+  - firstname: ["Qiqian"]
+    url: https://qiqianfu.github.io/
+
+"tao":
+  - firstname: ["Heyi"]
+    url: https://scholar.google.com/citations?user=LodPihsAAAAJ&hl=en
+
+"zhu":
+  - firstname: ["Hanshen"]
+    url: https://github.com/CIawevy
+  - firstname: ["Yingying"]
+    url: https://openalex.org/authors/A5165995387
+
+"blume":
+  - firstname: ["Ansel"]
+    url: https://anselblume.github.io/
+
+"nguyen":
+  - firstname: ["Khanh Duy"]
+    url: https://github.com/duynguyen2001
+
+"chen":
+  - firstname: ["Yangyi"]
+    url: https://yangyi-chen.github.io/
+
+"shlapentokh-rothman":
+  - firstname: ["Michal"]
+    url: https://michalmsr.web.illinois.edu/
+
+"jin":
+  - firstname: ["Xiaomeng"]
+    url: https://orcid.org/0009-0003-8331-7205
+
+"kim":
+  - firstname: ["Jeonghwan"]
+    url: https://jeonghwankim.dev/
+
+"sidhu":
+  - firstname: ["Mankeerat"]
+    url: https://mankeerat.github.io/
+
+"sinha":
+  - firstname: ["Raunak"]
+    url: https://openalex.org/authors/A5126963678
+
+"zala":
+  - firstname: ["Abhay"]
+    url: https://aszala.com/
+
+"stengel-eskin":
+  - firstname: ["Elias"]
+    url: https://esteng.github.io/
+
+"yin":
+  - firstname: ["Da"]
+    url: https://wadeyin9712.github.io/
+
+"mall":
+  - firstname: ["Utkarsh"]
+    url: https://utkarshmall.com/
+
+"yu":
+  - firstname: ["Zhou"]
+    url: https://www.cs.columbia.edu/~zhouyu/
+  - firstname: ["Chaohui"]
+    url: https://richardych.github.io/
+  - firstname: ["Xiyu"]
+    url: https://mlanthology.org/authors/y/yu-xiyu/
+  - firstname: ["Miao"]
+    url: https://www.semanticscholar.org/author/Miao-Yu/2527215043
+
+"chang":
+  - firstname: ["Kai-Wei"]
+    url: https://web.cs.ucla.edu/~kwchang/
+
+"cobb":
+  - firstname: ["Camille"]
+    url: https://camillec.com/
+
+"karahalios":
+  - firstname: ["Karrie"]
+    url: https://siebelschool.illinois.edu/about/people/all-faculty/kkarahal
+
+"chilton":
+  - firstname: ["Lydia"]
+    url: https://lydiachilton.com/
+
+"bansal":
+  - firstname: ["Mohit"]
+    url: https://www.cs.unc.edu/~mbansal/
+
+"peng":
+  - firstname: ["Nanyun"]
+    url: https://vnpeng.net/
+  - firstname: ["Yinuo"]
+    url: https://as.vanderbilt.edu/psychology/bio/yinuo-peng-/
+
+"vondrick":
+  - firstname: ["Carl"]
+    url: https://www.cs.columbia.edu/~vondrick/
+
+"ji":
+  - firstname: ["Heng"]
+    url: https://blender.cs.illinois.edu/hengji/research.html
+
+"du":
+  - firstname: ["Junping"]
+    url: https://teacher.bupt.edu.cn/dujunping/zh_CN/index.htm
+
+"hong":
+  - firstname: ["Zhibin"]
+    url: https://scholar.google.com.au/citations?user=9IIxWBsAAAAJ
+
+"ding":
+  - firstname: ["Changxing"]
+    url: https://www2.scut.edu.cn/ft_en/2025/1120/c45326a610634/page.htm
+  - firstname: ["Errui"]
+    url: https://scholar.google.com/citations?user=1wzEtxcAAAAJ
+  - firstname: ["Jian"]
+    url: https://dingjiansw101.github.io/
+
+"han":
+  - firstname: ["Junyu"]
+    url: https://mlanthology.org/authors/h/han-junyu/
+
+"zhao":
+  - firstname: ["Houlong"]
+    url: https://mlanthology.org/authors/z/zhao-houlong/
+
+"yang":
+  - firstname: ["Maoke"]
+    url: https://mlanthology.org/authors/y/yang-maoke/
+  - firstname: ["Kuiyuan"]
+    url: https://scholar.google.com/citations?hl=en&user=g2gAY_0AAAAJ
+
+"tong":
+  - firstname: ["Yunhai"]
+    url: https://msalab-pku.github.io/authors/yhtong/
+
+"datcu":
+  - firstname: ["Mihai"]
+    url: https://philab.esa.int/team/mihai-datcu/
+
+"pelillo":
+  - firstname: ["Marcello"]
+    url: https://www.dsi.unive.it/~pelillo/

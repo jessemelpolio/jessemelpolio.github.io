@@ -7,13 +7,17 @@
 {% endif %}
 {% assign title_url = paper_url | default: entry.website | default: entry.code %}
 <article class="paper" data-area="{{ entry.category | escape }}">
-  {% if page.url == '/' and figure %}
+  {% if figure %}
+    {% assign figure_url = figure.source %}
+    {% if figure.image %}
+      {% assign figure_url = '/assets/figures/' | append: figure.image | relative_url %}
+    {% endif %}
     <a
       class="thumbnail"
-      href="{{ '/assets/figures/' | append: figure.image | relative_url }}"
+      href="{{ figure_url | escape }}"
       aria-label="Enlarge figure for {{ entry.title | escape }}"
     >
-      <img src="{{ '/assets/figures/' | append: figure.image | relative_url }}" alt="{{ figure.alt | escape }}" loading="lazy">
+      <img src="{{ figure_url | escape }}" alt="{{ figure.alt | escape }}" loading="lazy" referrerpolicy="no-referrer">
       <svg viewBox="0 0 24 24" aria-hidden="true">
         <path d="M14 4h6v6m0-6-6 6M10 20H4v-6m0 6 6-6"/>
       </svg>

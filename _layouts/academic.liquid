@@ -10,8 +10,8 @@
         if (saved === 'dark' || saved === 'light') document.documentElement.dataset.theme = saved;
       } catch (error) {}
     </script>
-    <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
-    <script defer src="{{ '/assets/js/academic.js' | relative_url }}"></script>
+    <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url | bust_file_cache }}">
+    <script defer src="{{ '/assets/js/academic.js' | relative_url | bust_file_cache }}"></script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>

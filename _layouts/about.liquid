@@ -49,14 +49,4 @@ layout: academic
   {% bibliography --template paper --group_by none --max 6 %}
 </section>
 
-<dialog id="figure" aria-labelledby="fig-title">
-  <div class="figure-bar">
-    <span id="fig-index"></span>
-    <button type="button" aria-label="Previous figure" data-step="-1">←</button>
-    <button type="button" aria-label="Next figure" data-step="1">→</button>
-    <button type="button" aria-label="Close" autofocus data-close>×</button>
-  </div>
-  <img alt="">
-  <h2 id="fig-title"></h2>
-  <p><span id="caption"></span> <a>Paper ↗</a></p>
-</dialog>
+{% include figure-viewer.liquid %}

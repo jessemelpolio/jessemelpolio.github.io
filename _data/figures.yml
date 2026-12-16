@@ -1,4 +1,4 @@
-# Figure sources are recorded alongside the local copies for future updates.
+# Entries without a local image use the public source URL directly.
 xiao2026retoken:
   image: retoken.png
   source: https://arxiv.org/html/2607.28627v2/retoken_training.svg
@@ -23,3 +23,83 @@ bao2026unigenar:
   image: unigen.png
   source: https://arxiv.org/html/2607.24157v1/fig-compare.png
   alt: Results from UniGen-AR and specialized models on generation, depth estimation, restoration and editing.
+xiao2025textregion:
+  image: textregion.webp
+  source: https://s2.loli.net/2025/08/05/F1jHl4MV7eSWAto.png
+  alt: How TextRegion combines masks and image features for segmentation, grounding and retrieval.
+zhu2025training:
+  source: https://s2.loli.net/2025/08/05/htIZvles9pjfg5E.png
+  alt: A geometric edit that tilts the Leaning Tower of Pisa, with intermediate masks and refinement steps.
+gong2025instantedit:
+  image: instantedit.webp
+  source: https://arxiv.org/html/2508.06033v1/main_visual.png
+  alt: Text-guided edits from InstantEdit and other methods, shown alongside their input images.
+blume2024miracle:
+  image: miracle.webp
+  source: https://blender.cs.illinois.edu/paper/miraclesystem2024.pdf#page=2
+  alt: MIRACLE identifies a biplane and highlights its double wings and propeller.
+zhu2024anytime:
+  source: https://s2.loli.net/2024/09/29/b2mCgAlS3r7y4Zk.png
+  alt: AnytimeCL combines predictions from an original decoder and a decoder tuned on stored examples.
+zhu2023continual:
+  source: https://s2.loli.net/2023/11/29/48ULFRYgJZKmTkv.png
+  alt: The complementary memory system combines a fast exemplar learner with a frozen CLIP encoder.
+zhu2024consistent:
+  image: multimodal-gan.webp
+  source: https://s2.loli.net/2023/11/29/YcWr4FEsuafMimz.png
+  alt: Generated indoor scenes with corresponding depth and semantic maps.
+peng2023comparing:
+  # Original schematic based on the published abstract. Shapes illustrate categories, not the actual stimuli or counts.
+  image: learning-conditions.svg
+  source: https://jov.arvojournals.org/article.aspx?articleid=2791528
+  alt: Schematic of the full-set, mixed-batch and by-category conditions used to compare human and neural network learning. Shapes represent object categories.
+wu2023singleinsert:
+  image: singleinsert.webp
+  source: https://s2.loli.net/2023/11/29/HOTwY1JzE8PqxoA.png
+  alt: SingleInsert generates new views and compositions from individual reference images.
+xie2023learning:
+  source: https://s2.loli.net/2024/09/29/2TaOMg9ZE4sBiCr.png
+  alt: Examples of non-stationary textures synthesized from a single domain.
+wu2022ccpl:
+  source: https://s2.loli.net/2022/08/25/zf3RpCcSZGDhkUB.png
+  alt: How CCPL compares neighboring patches in the input frames and stylized outputs.
+zhu2021progressive:
+  source: https://i.loli.net/2021/04/21/FxvM76OEGsBHTz5.png
+  alt: A pose transfer network combines appearance and pose features to generate a person in a new pose.
+li2020semantic:
+  image: semantic-flow.webp
+  source: https://i.loli.net/2020/03/31/OT8u5NPAMykUsFL.png
+  alt: A street scene and its segmentation illustrate how semantic flow aligns features across resolutions.
+zhu2020semantically:
+  image: smis.webp
+  source: https://i.loli.net/2020/03/31/cFbdyOJ3Rj1xA8w.jpg
+  alt: Examples of varying clothing, scene regions and attributes while preserving the semantic layout.
+zhu2019asymmetric:
+  source: https://i.loli.net/2019/07/23/5d3705a04461b68294.png
+  alt: A comparison of standard and asymmetric non-local blocks for semantic segmentation.
+zhu2019progressive:
+  source: https://i.loli.net/2019/05/07/5cd1692717221.png
+  alt: Images of a person generated from one reference photo and a sequence of target poses.
+zhou2018non:
+  image: texture-expansion.webp
+  source: https://i.loli.net/2019/05/07/5cd167d79fe98.png
+  alt: Peacock feathers and wood grain expanded beyond the original texture samples.
+xia2018dota:
+  source: https://s2.loli.net/2024/09/29/zS5PvIaHB4Mx8re.png
+  alt: Aerial imagery from the DOTA object detection benchmark.
+liao2018rotation:
+  source: https://i.loli.net/2019/05/07/5cd16de14e40f.png
+  alt: Rotation-sensitive regression applied at multiple feature scales for scene text detection.
+lyu2017auto:
+  source: https://i.loli.net/2019/05/07/5cd16f08e48e8.png
+  alt: An autoencoder guides the synthesis of Chinese calligraphy from printed characters.
+liu2020wdnet:
+  image: wdnet.webp
+  source: https://openaccess.thecvf.com/content/WACV2021/papers/Liu_WDNet_Watermark-Decomposition_Network_for_Visible_Watermark_Removal_WACV_2021_paper.pdf#page=2
+  alt: WDNet separates the watermark and its opacity from each input to recover the underlying photograph.
+xu2021facecontroller:
+  source: https://arxiv.org/html/2102.11464v1/coeff_editing.png
+  alt: FaceController varies individual facial attributes across a sequence of portraits.
+xu2022mobilefaceswap:
+  source: https://arxiv.org/html/2201.03808v1/teaser.png
+  alt: MobileFaceSwap results alongside the source, target and reference methods.

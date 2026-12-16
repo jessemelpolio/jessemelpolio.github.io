@@ -48,13 +48,14 @@ if (filters) {
 
 const viewer = document.querySelector("#figure");
 if (viewer && viewer.showModal) {
-  const figures = [...document.querySelectorAll(".thumbnail")];
+  const links = [...document.querySelectorAll(".thumbnail")];
+  let figures;
   const picture = viewer.querySelector("img");
   let index = 0;
   function showFigure(next) {
     index = (next + figures.length) % figures.length;
     const link = figures[index];
-    const title = link.closest("article").querySelector("h3 a");
+    const title = link.closest("article").querySelector("h2 a, h3 a");
     picture.src = link.href;
     picture.alt = link.querySelector("img").alt;
     viewer.querySelector("#fig-index").textContent = index + 1 + " / " + figures.length;
@@ -63,11 +64,15 @@ if (viewer && viewer.showModal) {
     viewer.querySelector("a").href = title.href;
     if (!viewer.open) viewer.showModal();
   }
-  figures.forEach((link, i) =>
+  links.forEach((link) =>
     link.addEventListener("click", (event) => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
-      showFigure(i);
+      figures = links.filter((item) => !item.closest("[hidden]"));
+      viewer.querySelectorAll("[data-step]").forEach((button) => {
+        button.hidden = figures.length < 2;
+      });
+      showFigure(figures.indexOf(link));
     })
   );
   viewer.querySelectorAll("[data-step]").forEach((button) =>

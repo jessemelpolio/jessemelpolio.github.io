@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 398" width="840" height="398" role="img" aria-labelledby="title desc">
+  <title id="title">Object learning under three training conditions</title>
+  <desc id="desc">Objects from three illustrative categories are shown in one set, in mixed batches, or in batches dominated by one category.</desc>
+  <defs>
+    <circle id="a" r="14" fill="#007e76"/>
+    <rect id="b" x="-13" y="-13" width="26" height="26" rx="4" fill="#4f72b7"/>
+    <path id="c" d="M0 -16 16 13H-16Z" fill="#d68232"/>
+    <rect id="batch" x="-82" y="-42" width="164" height="84" rx="12" stroke="#b9cdc9" stroke-width="3" fill="#f4f8f7"/>
+    <g id="split">
+      <use href="#batch" x="348"/>
+      <use href="#batch" x="536"/>
+      <use href="#batch" x="724"/>
+    </g>
+    <g id="mixed">
+      <use href="#a" x="-54"/>
+      <use href="#c" x="-18"/>
+      <use href="#b" x="18"/>
+      <use href="#a" x="54"/>
+    </g>
+  </defs>
+  <rect width="840" height="398" fill="white"/>
+  <g font-family="Arial, sans-serif" font-size="32" font-weight="600" fill="#193d3a">
+    <text x="24" y="89">Full set</text>
+    <text x="24" y="210">Mixed batch</text>
+    <text x="24" y="331">By category</text>
+  </g>
+  <g transform="translate(0 78)">
+    <rect x="266" y="-42" width="540" height="84" rx="12" stroke="#b9cdc9" stroke-width="3" fill="#f4f8f7"/>
+    <use href="#a" x="305"/><use href="#b" x="347"/><use href="#c" x="389"/><use href="#c" x="431"/>
+    <use href="#b" x="473"/><use href="#a" x="515"/><use href="#b" x="557"/><use href="#a" x="599"/>
+    <use href="#c" x="641"/><use href="#a" x="683"/><use href="#c" x="725"/><use href="#b" x="767"/>
+  </g>
+  <g transform="translate(0 199)">
+    <use href="#split"/>
+    <use href="#mixed" x="348"/>
+    <use href="#c" x="482"/><use href="#b" x="518"/><use href="#a" x="554"/><use href="#b" x="590"/>
+    <use href="#b" x="670"/><use href="#c" x="706"/><use href="#a" x="742"/><use href="#c" x="778"/>
+  </g>
+  <g transform="translate(0 320)">
+    <use href="#split"/>
+    <use href="#a" x="294"/><use href="#a" x="330"/><use href="#b" x="366"/><use href="#a" x="402"/>
+    <use href="#b" x="482"/><use href="#c" x="518"/><use href="#b" x="554"/><use href="#b" x="590"/>
+    <use href="#c" x="670"/><use href="#c" x="706"/><use href="#c" x="742"/><use href="#a" x="778"/>
+  </g>
+</svg>
